@@ -10,7 +10,7 @@ import:
   "private/write.rhm"
   "private/head.rhm".head_width
 
-def main_mirror = "https://users.cs.utah.edu/plt/rhombus/"
+def main_mirror = "https://download.rhombus-lang.org/releases"
 
 elem select
 elem option
